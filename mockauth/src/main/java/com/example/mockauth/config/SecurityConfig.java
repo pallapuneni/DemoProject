@@ -9,7 +9,6 @@ import org.springframework.security.web.SecurityFilterChain;
 
 @Configuration
 public class SecurityConfig {
-
     // ✅ Logger instance to print security setup details during app startup
     private static final Logger log = LoggerFactory.getLogger(SecurityConfig.class);
 
